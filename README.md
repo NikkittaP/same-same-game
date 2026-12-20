@@ -4,7 +4,7 @@ Public pages for the game **Same Same!** for iPhone, iPad and Android
 (`com.nikitapetrovapps.samesame` on both),
 served by GitHub Pages from the `main` branch, root folder.
 
-- `index.html` — landing page; the game is live on Google Play
+- `index.html` — landing page; the game is live on the App Store and Google Play
 - `privacy/index.html` — privacy policy; this is the URL given to Google Play Console
   and App Store Connect:
   `https://nikitapetrovapps.com/same-same-game/privacy/`
